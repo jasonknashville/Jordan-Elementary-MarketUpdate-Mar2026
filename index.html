@@ -41,6 +41,61 @@ body {
 }
 .header img { max-width: 200px; }
 
+/* TOOL NAV */
+.tool-nav {
+  background: #12263f;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+  padding: 0 20px;
+}
+.tool-nav-inner {
+  max-width: 1060px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 42px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.tool-nav-inner::-webkit-scrollbar { display: none; }
+.tool-nav-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #f0b429;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  white-space: nowrap;
+  transition: background .15s;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.tool-nav-home svg { width: 13px; height: 13px; }
+.tool-nav-home:hover { background: rgba(255,255,255,.08); }
+.tool-nav-divider {
+  color: rgba(255,255,255,.2);
+  padding: 0 4px;
+  font-size: 14px;
+}
+.tool-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: rgba(255,255,255,.6);
+  font-size: 12px;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  white-space: nowrap;
+  transition: all .15s;
+}
+.tool-nav-link:hover { color: white; background: rgba(255,255,255,.08); }
+.tool-nav-link.active { color: white; font-weight: 600; }
+
 .hero {
   background: linear-gradient(135deg, var(--blue) 0%, var(--blue-dark) 100%);
   color: white;
@@ -476,6 +531,23 @@ body {
 <!-- HEADER -->
 <div class="header">
   <img src="https://kvcore-library.s3.amazonaws.com/remax1stchoice8207/images/03b9616f75a8e185d56a93c799829fdf.png" alt="RE/MAX 1st Choice – Jason Kaczmarski Team">
+</div>
+
+<!-- NAV BAR -->
+<div class="tool-nav">
+  <div class="tool-nav-inner">
+    <a class="tool-nav-home" href="https://jasonknashville.github.io/Market-Reports-Hub/">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 6.5L8 2l6 4.5V14a1 1 0 01-1 1H3a1 1 0 01-1-1V6.5z"/><path d="M6 15V9h4v6"/></svg>
+      All Reports
+    </a>
+    <span class="tool-nav-divider">|</span>
+    <a class="tool-nav-link active" href="https://jasonknashville.github.io/Jordan-Elementary-MarketUpdate-Mar2026/">
+      🏫 Jordan Elementary Zone
+    </a>
+    <a class="tool-nav-link" href="https://jasonknashville.github.io/Jordan-v-Lakefront-with-Dock/">
+      ⚓ Lakefront Market
+    </a>
+  </div>
 </div>
 
 <!-- HERO -->
